@@ -1,0 +1,14 @@
+{
+  "name": "eu-project-tools",
+  "description": "Tools for EU-funded project teams: build and publish project websites.",
+  "owner": {
+    "name": "SafeAge AI project team"
+  },
+  "plugins": [
+    {
+      "name": "eu-project-site",
+      "source": "./eu-project-site",
+      "description": "Builds multilingual websites for EU-funded projects from the project documents and publishes them to Hostinger."
+    }
+  ]
+}

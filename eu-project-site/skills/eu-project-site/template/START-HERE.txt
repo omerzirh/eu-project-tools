@@ -1,0 +1,96 @@
+{{PROJECT_NAME}} WEBSITE - HOW TO PUBLISH IT TO HOSTINGER WITH CLAUDE CODE
+=====================================================================
+
+This folder contains the {{PROJECT_NAME}} project website and everything
+Claude Code needs to put it online on Hostinger.
+
+You do not need to know any code. You do four small things once,
+then you talk to Claude.
+
+To look at the website before publishing: open the "public" folder and
+double-click "index.html".
+
+
+WHAT YOU NEED
+-------------
+- A Hostinger web hosting plan (Web or Cloud hosting) with the domain
+  you want the website on. The "Website Builder only" plan does not work.
+- Claude Code installed on your computer (desktop app or terminal).
+- This folder somewhere easy to find, for example Documents.
+
+
+STEP 1 - CREATE A HOSTINGER API TOKEN (one time)
+------------------------------------------------
+The token is a kind of password that lets Claude publish to your
+Hostinger account.
+
+1. Log in at https://hpanel.hostinger.com
+2. Click your profile icon (top right), then "Account", then "API".
+3. Create a new token. Give it a name such as "{{PROJECT_NAME}} website".
+4. Copy the token. Hostinger shows it only once.
+
+Keep the token private. Do not email it or post it anywhere.
+Anyone who has it can change your Hostinger websites.
+
+
+STEP 2 - OPEN THE FOLDER IN CLAUDE CODE
+---------------------------------------
+Open Claude Code and choose this folder as the working folder.
+
+(Terminal users: go into the folder and type:  claude)
+
+
+STEP 3 - ASK CLAUDE TO PUBLISH
+------------------------------
+Type this message to Claude, with your own domain:
+
+    Publish this website to Hostinger. My domain is example.com
+
+Claude will:
+- check that your computer has what it needs (and help you install
+  Node.js if it is missing),
+- ask you for the API token and store it safely in this folder,
+- show you the websites on your Hostinger account,
+- ask you to confirm the domain,
+- upload the website.
+
+When Claude asks permission to run a command, choose "Yes".
+
+After a minute, open your domain in the browser. If you still see an
+old page, refresh with Ctrl+Shift+R (Windows) or Cmd+Shift+R (Mac).
+
+
+IMPORTANT - READ BEFORE PUBLISHING
+----------------------------------
+Publishing REPLACES everything that is currently on that domain.
+This cannot be undone. If the domain already has a website you want
+to keep, tell Claude first, or use a new domain or subdomain.
+
+
+CHANGING THE WEBSITE LATER
+--------------------------
+Just ask Claude in plain language, in this same folder. Examples:
+
+    Add a news item: our first workshop was on ... in ...
+    Change the contact email to ...
+    Add the workshop dates to the timeline.
+    Then publish to Hostinger.
+
+Claude updates all languages together and publishes again.
+The token is remembered, so you do not need to create it again.
+
+
+IF SOMETHING GOES WRONG
+-----------------------
+- "Unauthenticated" or "401": the token is wrong or expired. Create a
+  new one (Step 1) and tell Claude "here is a new Hostinger token".
+- The domain is not in the list: the hosting is on a different Hostinger
+  account, or the domain is not yet added to the hosting plan in hPanel.
+- No padlock in the browser: in hPanel go to Security > SSL and install
+  the free SSL certificate for the domain.
+- Anything else: copy the error message to Claude and ask what to do.
+
+
+THINGS TO CHECK BEFORE THE WEBSITE GOES PUBLIC
+----------------------------------------------
+{{OPEN_QUESTIONS}}

@@ -1,0 +1,85 @@
+EU PROJECT WEBSITE BUILDER - PLUGIN FOR CLAUDE CODE
+===================================================
+
+This plugin teaches Claude Code how to build a website for an EU-funded
+project (Erasmus+ and similar) from the project documents, and how to
+publish it to Hostinger.
+
+
+INSTALL (one time)
+------------------
+1. Open Claude Code (any folder) and write:
+
+       Install the plugin eu-project-site from the GitHub repository
+       omerzirh/eu-project-tools
+
+   Claude runs these commands for you (say "Yes" when it asks):
+
+       claude plugin marketplace add omerzirh/eu-project-tools
+       claude plugin install eu-project-site@eu-project-tools
+
+   No GitHub account is needed.
+
+2. Close Claude Code and open it again.
+
+TO GET A NEWER VERSION LATER, write to Claude:
+
+       Update the eu-project-site plugin
+
+
+USE IT FOR A NEW PROJECT
+------------------------
+1. Make a new empty folder for the project, for example
+   Documents/g-cars-website, and open Claude Code in it.
+
+2. Write something like this, with your own links:
+
+       Create the website for our new EU project. Here are the documents:
+       - Application form: (Google Drive link)
+       - Brand kit: (Google Drive link)
+       - Partner logos: (Google Drive link) - coordinator is ...
+       - Partner websites sheet: (Google Drive link)
+       - EU co-funding logos: (Google Drive link)
+       - Kick-off agenda and information pack: (Google Drive link)
+
+   Instead of links you can also copy the files into the project folder.
+   For Drive links, the Google Drive connector must be switched on in
+   Claude.
+
+3. Claude builds the site, checks it, and gives you a list of things to
+   confirm. Look at the result by opening public/index.html.
+
+4. When you are happy, write:
+
+       Publish this website to Hostinger. My domain is example.com
+
+   The first time, Claude asks for a Hostinger API token
+   (hPanel > profile > Account > API).
+   Publishing REPLACES whatever is on that domain. Claude asks you to
+   confirm the domain first.
+
+
+CHANGING A WEBSITE LATER
+------------------------
+Open Claude Code in that project's folder and ask in plain language:
+
+       Add a news item about our workshop on ... Then publish.
+
+
+ALWAYS CHECK YOURSELF
+---------------------
+- Translations are made by Claude. Ask a native speaker at a partner
+  organisation to read them.
+- The footer disclaimer: confirm the wording with your National Agency.
+- Read the list of open questions Claude gives at the end.
+
+
+KEEP IT SAFE
+------------
+- Never share your Hostinger API token, and never paste it into a
+  document, email or chat with other people. If it leaks, delete it in
+  hPanel (Account > API) and create a new one.
+- Only the "public" folder of a project goes online. Keep application
+  forms, grant agreements and budgets outside that folder.
+- Before publishing a PDF as a download, check it for mobile numbers
+  and private email addresses.

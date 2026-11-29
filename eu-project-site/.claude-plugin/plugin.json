@@ -1,0 +1,7 @@
+{
+  "name": "eu-project-site",
+  "version": "0.2.0",
+  "description": "Builds multilingual websites for EU-funded projects (Erasmus+ and similar) from the application form, brand kit and partner logos, following EU visibility rules, and publishes them to Hostinger.",
+  "author": { "name": "SafeAge AI project team" },
+  "keywords": ["erasmus", "eu-project", "website", "hostinger"]
+}

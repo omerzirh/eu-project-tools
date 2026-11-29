@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{PROJECT_NAME}} | {{PROGRAMME}} project</title>
+<meta name="description" content="{{ONE_SENTENCE_SUMMARY}}">
+<meta property="og:title" content="{{PROJECT_NAME}}">
+<meta property="og:description" content="{{ONE_SENTENCE_SUMMARY}}">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!--
+  STARTING POINT ONLY. This file fixes the parts every site must have and how
+  translation works. Design the header, hero, sections and footer layout yourself,
+  following references/design.md. Replace every {{placeholder}}.
+
+  Translation: every visible text gets data-i18n="some.key". English lives here;
+  other languages live in assets/js/i18n.js under the same keys.
+  For alt text use data-i18n-alt, for title attributes data-i18n-title.
+-->
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header>
+  <!-- logo, navigation -->
+  <!-- Language buttons: one per site language. main.js finds them by data-lang. -->
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en" lang="en" aria-pressed="true" title="English">EN</button>
+  </div>
+  <!-- Optional: <button class="size-btn" type="button" aria-pressed="false">A+</button> toggles larger text -->
+  <!-- Optional: <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button> with <nav id="nav"> -->
+</header>
+
+<main id="main">
+  <!-- Hero: one <h1>, and the EU emblem (required here and in the footer) -->
+  <img src="assets/img/eu-co-funded.png" alt="Co-funded by the European Union" width="1424" height="299" data-i18n-alt="eu.alt">
+
+  <!-- Sections: about, project facts, objectives, target groups, activities, results,
+       timeline, news and events, partners (coordinator first), contact -->
+</main>
+
+<footer>
+  <!-- Required: EU emblem on a white surface + official disclaimer in the page language -->
+  <div class="eu-box"><img src="assets/img/eu-co-funded.png" alt="Co-funded by the European Union" width="1424" height="299" data-i18n-alt="eu.alt"></div>
+  <p class="disclaimer" data-i18n="disclaimer">{{OFFICIAL_ENGLISH_DISCLAIMER}}</p>
+  <!-- Project name, full title, project number, partner names -->
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

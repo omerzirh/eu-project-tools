@@ -1,0 +1,14 @@
+/* Accessibility base only. Write this project's own design below (see references/design.md).
+   Do not copy the stylesheet of the example project. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html.big { font-size: 118%; }
+img { max-width: 100%; height: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; }
+.skip:focus { top: 1rem; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.eu-box { background: #fff; padding: 1rem 1.2rem; }  /* the EU emblem needs a white surface */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---- project design starts here ---- */
